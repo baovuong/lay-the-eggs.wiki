@@ -5,5 +5,10 @@
 * https://opentoonz.github.io/e/
 * https://www.synfig.org/
 
-# Coding
+# Programming Editors
 * Visual Studio Code
+
+# Graphics/Game/Physics Engines
+* http://www.pixijs.com
+* Box2D
+* http://brm.io/matter-js/
